@@ -26,6 +26,6 @@ Available for fixed-scope audits and remote contracts (full UK/EU overlap, US Ea
 - CI security scanning for repos, `SKILL.md` bundles, and MCP configs
 - Custom MCP servers for Flutter, .NET/ASP.NET Core, and Python backends
 
-- Portfolio: [oghenekaro-1587b.web.app](https://richkazz.consorielle.com)
+- Portfolio: [richkazz.consorielle.com](https://richkazz.consorielle.com)
 - Medium: [@edawarekaro](https://medium.com/@edawarekaro)
 - LinkedIn: [karo-edaware-39b1171b2](https://www.linkedin.com/in/karo-edaware-39b1171b2)
